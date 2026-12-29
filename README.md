@@ -7,3 +7,5 @@ Builds a step by step career pivot plan mapping transferable skills and first pr
 Use the `/career-pivot-planner` command followed by the details the skill needs, or ask in plain words.
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
